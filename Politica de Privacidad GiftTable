@@ -7,19 +7,21 @@ Aplicación: GiftTable
 Correo electrónico de contacto: yaelzamora.moreno@gmail.com
 2. Información que recopilamos
 Para ofrecer las funciones principales de GiftTable, recopilamos únicamente la información necesaria:
-Datos de cuenta e inicio de sesión: Nombre de usuario y dirección de correo electrónico, proporcionados al registrarte directamente o al iniciar sesión mediante Google Sign-In.
-Contenido generado por el usuario: Información de tus eventos, listas de regalos y las fotografías que tomes directamente desde la aplicación.
+Datos de cuenta e inicio de sesión: Nombre de usuario y dirección de correo electrónico, proporcionados al registrarte directamente o al iniciar sesión mediante Google Sign-In o Sign in with Apple (disponible en dispositivos iOS).
+Contenido generado por el usuario: Información de tus eventos, listas de regalos y las fotografías que tomes con la cámara o selecciones desde la galería de tu dispositivo para portadas, artículos o recuerdos del evento.
 Datos para notificaciones: Identificadores técnicos necesarios para enviarte recordatorios cuando un evento esté próximo.
 No recopilamos información financiera, datos de ubicación precisa, contactos del dispositivo ni datos sensibles.
 3. Permisos del dispositivo
 GiftTable solicita únicamente los siguientes permisos:
-Cámara: Se utiliza exclusivamente para tomar fotografías dentro de la aplicación (por ejemplo, de artículos para tu mesa de regalos). La aplicación no accede al almacenamiento ni a la galería de tu dispositivo, y las fotos capturadas no se guardan en la memoria local de tu teléfono; se envían y almacenan directamente en la nube de la aplicación.
-Notificaciones: Se utilizan únicamente para avisarte sobre la proximidad de tus eventos o de aquellos a los que te hayas unido. Puedes desactivar las notificaciones en cualquier momento desde los ajustes de tu dispositivo.
+Cámara: Se utiliza para tomar fotografías directamente desde la aplicación (por ejemplo, de artículos para tu mesa de regalos o momentos del evento).
+Galería / Biblioteca de fotos (lectura y guardado): Se utiliza únicamente cuando eliges seleccionar imágenes existentes de tu dispositivo para usarlas como portada de una mesa o imagen de un regalo, así como cuando decides descargar y guardar fotografías de recuerdo de un evento en la galería de tu dispositivo. La aplicación no accede ni escanea tu galería en segundo plano ni sin tu autorización explícita.
+Notificaciones: Se utilizan únicamente para avisarte sobre la proximidad de tus eventos o de aquellos a los que te hayas unido. Puedes desactivarlas en cualquier momento desde los ajustes de tu dispositivo.
 4. Cómo utilizamos tu información
 Usamos los datos recopilados únicamente para:
 Crear, autenticar y administrar tu cuenta de usuario.
 Almacenar y mostrar tus mesas de regalos, eventos y fotografías.
 Permitir el acceso a las listas y fotos a los invitados que cuenten con el código correspondiente.
+Permitirte guardar en tu dispositivo las fotos de recuerdo que decidas descargar.
 Enviarte notificaciones de recordatorio sobre eventos próximos.
 Mantener la seguridad, estabilidad y funcionamiento técnico de la aplicación.
 5. Visibilidad y compartición de contenido
@@ -27,11 +29,13 @@ Acceso mediante código de evento: Las listas de regalos y las fotografías asoc
 No venta de datos: No vendemos, alquilamos ni comercializamos tus datos personales con terceros.
 Transferencias por obligación legal: Solo podremos divulgar información si así lo exige la ley o una orden de autoridad competente.
 6. Infraestructura y servicios de terceros
-GiftTable utiliza servicios de Google Firebase (provistos por Google LLC) como infraestructura tecnológica:
-Firebase Authentication: Para gestionar el registro e inicio de sesión (incluyendo Google Sign-In).
+GiftTable utiliza servicios de Google Firebase (provistos por Google LLC) como infraestructura tecnológica y proveedores de autenticación de terceros:
+Firebase Authentication: Para gestionar el registro e inicio de sesión, integrando Google Sign-In y Sign in with Apple (en iOS).
 Cloud Firestore: Para almacenar los datos de perfil (nombre de usuario y correo electrónico) y la información de eventos y mesas de regalos.
-Firebase Storage: Para almacenar las fotografías tomadas dentro de la aplicación.
-Estos servicios operan bajo las medidas de seguridad y políticas de privacidad de Google, las cuales puedes consultar en: https://policies.google.com/privacy.
+Firebase Storage: Para almacenar las fotografías subidas desde la aplicación.
+Estos servicios operan bajo las medidas de seguridad y políticas de privacidad de sus respectivos proveedores:
+Google / Firebase: https://policies.google.com/privacy
+Apple (Sign in with Apple): https://www.apple.com/legal/privacy/
 GiftTable no integra redes publicitarias, herramientas de analítica de terceros ni pasarelas de pago dentro de la aplicación.
 7. Conservación y eliminación de cuenta y datos
 Conservamos tu información únicamente mientras mantengas una cuenta activa en GiftTable.
