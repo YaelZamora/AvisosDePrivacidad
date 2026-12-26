@@ -1,0 +1,29 @@
+Política de Privacidad de Penguin Player
+Última actualización: [Fecha, ej. 26 de diciembre de 2026]
+En Penguin Player respetamos tu privacidad. Esta Política de Privacidad explica cómo funciona nuestra aplicación respecto al acceso a tu dispositivo y el manejo de tu información.
+1. Información que no recopilamos
+Penguin Player está diseñada para funcionar de forma completamente local en tu dispositivo. No recopilamos, almacenamos ni compartimos ningún dato personal. En particular:
+Sin cuentas ni registro: No solicitamos inicio de sesión, nombre, correo electrónico, número de teléfono ni contraseñas.
+Sin seguimiento: No recopilamos tu ubicación, historial de navegación ni hábitos de escucha.
+Sin envío de archivos: Tus archivos de música nunca se suben a servidores externos ni salen de tu dispositivo.
+2. Permisos del dispositivo y acceso a archivos
+Para cumplir con su función principal, Penguin Player solicita permiso de acceso al almacenamiento o a los archivos multimedia de tu teléfono (como READ_MEDIA_AUDIO o READ_EXTERNAL_STORAGE en Android).
+Este permiso se utiliza exclusivamente para:
+Escanear las carpetas locales de tu dispositivo con el fin de detectar tus archivos de audio en formato MP3.
+Mostrar tu biblioteca musical dentro de la aplicación y permitir la reproducción local.
+Todo el escaneo y procesamiento ocurre directamente en tu teléfono. La aplicación no modifica, elimina ni lee archivos ajenos a tu biblioteca de audio sin tu acción directa.
+3. Datos almacenados localmente
+Cualquier configuración propia de la aplicación (como preferencias de reproducción, ecualizador o listas de reproducción creadas dentro de la app) se guarda únicamente en la memoria interna de tu dispositivo. Si desinstalas Penguin Player, estos datos se eliminan junto con la aplicación.
+4. Servicios de terceros
+Penguin Player no integra servicios de análisis, publicidad ni rastreadores de terceros que recopilen información sobre ti. No vendemos, alquilamos ni transferimos información a terceros, ya que no tenemos acceso a ningún dato tuyo.
+5. Privacidad de menores
+Dado que Penguin Player no recopila información personal de ningún usuario, cumple con las normativas de protección de privacidad infantil (como COPPA) y puede ser utilizada por personas de todas las edades sin riesgo de recolección de datos.
+6. Seguridad
+Al operar de manera local y no transmitir información a través de internet, tus archivos y tu actividad de reproducción permanecen bajo tu control directo dentro de la seguridad propia de tu dispositivo.
+7. Cambios en esta Política de Privacidad
+Podemos actualizar esta Política de Privacidad ocasionalmente si añadimos nuevas funciones a la aplicación. Cualquier cambio se publicará en esta misma página junto con la nueva fecha de actualización.
+8. Contacto
+Si tienes preguntas o sugerencias sobre esta Política de Privacidad, puedes escribirnos a:
+Responsable / Desarrollador: [Tu nombre o nombre de tu estudio]
+Correo electrónico: [tu-correo@ejemplo.com]
+Antes de publicarla en Google Play o App Store, recuerda reemplazar los textos entre corchetes con tus datos reales. Si en algún momento integras herramientas como Firebase Crashlytics, anuncios (AdMob) o estadísticas de uso, deberás actualizar la sección de Servicios de terceros para reflejar qué datos técnicos recopilan esos SDK.
