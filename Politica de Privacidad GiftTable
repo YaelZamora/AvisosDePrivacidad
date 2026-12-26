@@ -1,0 +1,51 @@
+Política de Privacidad de GiftTable
+Última actualización: 26 de diciembre de 2026
+En GiftTable respetamos tu privacidad y nos comprometemos a proteger tus datos personales. Esta Política de Privacidad explica qué información recopilamos, cómo la utilizamos, cómo se comparte dentro de la aplicación y qué opciones tienes para gestionarla o eliminarla.
+1. Responsable del tratamiento de datos
+Responsable: Yael Javier Zamora Moreno
+Aplicación: GiftTable
+Correo electrónico de contacto: yaelzamora.moreno@gmail.com
+2. Información que recopilamos
+Para ofrecer las funciones principales de GiftTable, recopilamos únicamente la información necesaria:
+Datos de cuenta e inicio de sesión: Nombre de usuario y dirección de correo electrónico, proporcionados al registrarte directamente o al iniciar sesión mediante Google Sign-In.
+Contenido generado por el usuario: Información de tus eventos, listas de regalos y las fotografías que tomes directamente desde la aplicación.
+Datos para notificaciones: Identificadores técnicos necesarios para enviarte recordatorios cuando un evento esté próximo.
+No recopilamos información financiera, datos de ubicación precisa, contactos del dispositivo ni datos sensibles.
+3. Permisos del dispositivo
+GiftTable solicita únicamente los siguientes permisos:
+Cámara: Se utiliza exclusivamente para tomar fotografías dentro de la aplicación (por ejemplo, de artículos para tu mesa de regalos). La aplicación no accede al almacenamiento ni a la galería de tu dispositivo, y las fotos capturadas no se guardan en la memoria local de tu teléfono; se envían y almacenan directamente en la nube de la aplicación.
+Notificaciones: Se utilizan únicamente para avisarte sobre la proximidad de tus eventos o de aquellos a los que te hayas unido. Puedes desactivar las notificaciones en cualquier momento desde los ajustes de tu dispositivo.
+4. Cómo utilizamos tu información
+Usamos los datos recopilados únicamente para:
+Crear, autenticar y administrar tu cuenta de usuario.
+Almacenar y mostrar tus mesas de regalos, eventos y fotografías.
+Permitir el acceso a las listas y fotos a los invitados que cuenten con el código correspondiente.
+Enviarte notificaciones de recordatorio sobre eventos próximos.
+Mantener la seguridad, estabilidad y funcionamiento técnico de la aplicación.
+5. Visibilidad y compartición de contenido
+Acceso mediante código de evento: Las listas de regalos y las fotografías asociadas a un evento son visibles únicamente para los usuarios que cuentan con el código de acceso de dicho evento.
+No venta de datos: No vendemos, alquilamos ni comercializamos tus datos personales con terceros.
+Transferencias por obligación legal: Solo podremos divulgar información si así lo exige la ley o una orden de autoridad competente.
+6. Infraestructura y servicios de terceros
+GiftTable utiliza servicios de Google Firebase (provistos por Google LLC) como infraestructura tecnológica:
+Firebase Authentication: Para gestionar el registro e inicio de sesión (incluyendo Google Sign-In).
+Cloud Firestore: Para almacenar los datos de perfil (nombre de usuario y correo electrónico) y la información de eventos y mesas de regalos.
+Firebase Storage: Para almacenar las fotografías tomadas dentro de la aplicación.
+Estos servicios operan bajo las medidas de seguridad y políticas de privacidad de Google, las cuales puedes consultar en: https://policies.google.com/privacy.
+GiftTable no integra redes publicitarias, herramientas de analítica de terceros ni pasarelas de pago dentro de la aplicación.
+7. Conservación y eliminación de cuenta y datos
+Conservamos tu información únicamente mientras mantengas una cuenta activa en GiftTable.
+Eliminación desde la aplicación: Puedes eliminar tu cuenta en cualquier momento utilizando el botón de Eliminar cuenta disponible dentro de la aplicación. Al hacerlo, se eliminarán de forma permanente tu cuenta de autenticación, tus datos de perfil, tus eventos y las fotografías asociadas almacenadas en nuestros servidores de Firebase.
+Eliminación por correo electrónico: Si prefieres solicitar la eliminación de tu cuenta y datos sin acceder a la aplicación, puedes escribir a yaelzamora.moreno@gmail.com desde el correo registrado indicando tu solicitud. Procesaremos la baja a la brevedad posible.
+8. Seguridad de la información
+Toda la comunicación entre la aplicación y los servidores de Firebase se realiza mediante conexiones cifradas (HTTPS/TLS). Aunque aplicamos medidas técnicas razonables para proteger tu información, ningún sistema de transmisión o almacenamiento en internet es completamente infalible.
+9. Privacidad de menores de edad
+GiftTable está dirigida a personas mayores de 13 años. Los usuarios menores de 18 años deben utilizar la aplicación bajo la supervisión o con el consentimiento de sus padres o tutores legales, conforme a la legislación aplicable. No recopilamos deliberadamente datos personales de menores de 13 años; si detectas que un menor de esa edad ha proporcionado información, escríbenos a yaelzamora.moreno@gmail.com para eliminarla de inmediato.
+10. Derechos del usuario
+Como titular de tus datos personales, tienes derecho a acceder, rectificar, cancelar u oponerte al tratamiento de tu información (derechos ARCO y equivalentes según tu jurisdicción). Para ejercer cualquiera de estos derechos, contáctanos en yaelzamora.moreno@gmail.com.
+11. Cambios a esta Política de Privacidad
+Podemos actualizar esta Política de Privacidad ocasionalmente para reflejar cambios en la aplicación o en requisitos legales. Cuando ocurra, actualizaremos la fecha de "Última actualización" en la parte superior del documento y, si los cambios son relevantes, te lo notificaremos dentro de la aplicación.
+12. Contacto
+Si tienes dudas, comentarios o solicitudes relacionadas con esta Política de Privacidad, puedes escribir a:
+Responsable: Yael Javier Zamora Moreno
+Correo electrónico: yaelzamora.moreno@gmail.com
